@@ -1,7 +1,7 @@
 {
   "source": "https://geo.datav.aliyun.com/areas_v3/",
   "sourceName": "阿里云 DataV GeoAtlas（行政区划中心点）",
-  "fetchedAt": "2026-12-31T02:50:10.024Z",
+  "fetchedAt": "2027-01-01T02:49:31.436Z",
   "counts": {
     "city": 329,
     "county": 2834,
